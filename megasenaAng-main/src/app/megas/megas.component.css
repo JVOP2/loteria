@@ -1,0 +1,54 @@
+.circle {
+  background-color: #f8f9fa;
+  border-radius: 50%;
+  margin-right: 8px;
+  height: 40px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #6c757d;
+  font-weight: bold;
+}
+
+.circle p {
+  color: #495057;
+  margin: 0;
+  font-size: 14px;
+}
+
+.circle-bet {
+  background-color: #f8f9fa;
+  border-radius: 50%;
+  margin-right: 8px;
+  height: 35px;
+  width: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #6c757d;
+  transition: all 0.3s ease;
+}
+
+.circle-bet p {
+  color: #6c757d;
+  margin: 0;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.circle-bet.hit {
+  background-color: #17a2b8;
+  border-color: #17a2b8;
+  transform: scale(1.1);
+}
+
+.circle-bet.hit p {
+  color: white;
+}
+
+.btn-lg {
+  padding: 12px 30px;
+  font-size: 18px;
+  font-weight: bold;
+}
